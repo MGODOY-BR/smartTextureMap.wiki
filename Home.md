@@ -3,3 +3,4 @@
 * Reduce the travels between 3D modeler and photo editor
 * Concentrate in what is important: avoid to make seams and organize texture map to models less important
 * Be able to create windows batch files to convert how many files as you want it.
+![](https://github.com/MGODOY-BR/smartTextureMap/blob/master/%5Bpromo%5D/identifyFaces.png)
